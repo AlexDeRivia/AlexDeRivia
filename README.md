@@ -17,8 +17,6 @@ Ingeniero de sistemas & desarrollador full stack. Construyo aplicaciones y APIs 
 
 **Ahora.** Exploro cómo integrar IA en aplicaciones y en el proceso de desarrollo.
 
-**[UGEL Santa](https://alexalcantara.dev/es/experience/ugel-santa)** · Sistema de gestión y consulta de actas de evaluación.
-
 ---
 
 **[Portfolio](https://alexalcantara.dev)** · [LinkedIn](https://www.linkedin.com/in/alex-alcantara-zuniga/)
