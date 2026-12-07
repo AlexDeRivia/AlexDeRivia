@@ -4,7 +4,7 @@
 </picture>
 
 <details>
-<summary>🇪🇸 <b>Leer en Español</b></summary>
+<summary><b>Leer en Español</b></summary>
 <br>
 
 <picture>
