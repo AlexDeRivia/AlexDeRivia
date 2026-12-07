@@ -1,38 +1,38 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./terminal-oscuro.svg">
-  <img src="./terminal-claro.svg" width="760" alt="Alex Alcantara">
-</picture>
+```console
+alex@dev:~$ whoami
+Alex Alcantara · Systems Engineer & Full Stack Developer
 
-Systems Engineer & Full Stack Developer. I build web applications and APIs to digitize and optimize workflows.
+alex@dev:~$ cat mission.txt
+I build web applications and APIs to digitize and optimize workflows.
+```
 
-## Stack
+```diff
+- manual processes, paper trails, spreadsheets chaos
++ web apps, REST APIs, automated workflows
+```
 
-`Backend` · Laravel, PHP, Java, Spring Boot, Python, Django, Node.js, REST APIs<br>
+```ts
+const alex = {
+  role: "Systems Engineer & Full Stack Developer",
+  stack: {
+    backend:  ["Laravel", "Spring Boot", "Django", "Node.js"],
+    frontend: ["React", "Next.js", "TypeScript", "Tailwind"],
+    data:     ["PostgreSQL", "MySQL", "Pandas", "Power BI"],
+    tools:    ["Docker", "CI/CD", "GCP", "Git"],
+  },
+  currentlyBuilding: "...",
+  openTo: ["full-time", "freelance"],
+} as const;
+```
 
-`Frontend` · JavaScript, TypeScript, React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap<br>
+```mermaid
+flowchart LR
+    A[Problem] --> B[Spring Boot / Laravel API]
+    B --> C[(PostgreSQL)]
+    B --> D[React / Next.js UI]
+    D --> E[Docker + CI/CD]
+    E --> F[Production on GCP]
+```
 
-`Data` · MySQL, PostgreSQL, Microsoft SQL Server, Scikit-learn, Pandas, NumPy, Power BI<br>
-
-`Tools` · Git, GitHub, Docker, CI/CD, Maven, Vite, GCP, Scrum, Jira, Claude Code, Codex
-
-<details>
-  <summary>🇪🇸 <b>Leer en Español</b></summary>
-  <br>
-
-  Ingeniero de sistemas & desarrollador full stack. Construyo aplicaciones y APIs para digitalizar procesos.
-
-  ### Stack
-
-  `Backend` · Laravel, PHP, Java, Spring Boot, Python, Django, Node.js, REST APIs<br>
-  
-  `Frontend` · JavaScript, TypeScript, React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap<br>
-  
-  `Datos` · MySQL, PostgreSQL, Microsoft SQL Server, Scikit-learn, Pandas, NumPy, Power BI<br>
-  
-  `Herramientas` · Git, GitHub, Docker, CI/CD, Maven, Vite, GCP, Scrum, Jira, Claude Code, Codex
-</details>
-
----
-
-**[Portfolio](https://alexalcantara.dev)** · [LinkedIn](https://www.linkedin.com/in/alex-alcantara-zuniga/)
-
+> [!TIP]
+> Open to opportunities. Best way to reach me: [LinkedIn](https://www.linkedin.com/in/alex-alcantara-zuniga/)
