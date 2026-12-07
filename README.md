@@ -8,8 +8,11 @@ Systems Engineer & Full Stack Developer. I build web applications and APIs to di
 ## Stack
 
 `Backend` · Laravel, PHP, Java, Spring Boot, Python, Django, Node.js, REST APIs<br>
+
 `Frontend` · JavaScript, TypeScript, React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap<br>
+
 `Data` · MySQL, PostgreSQL, Microsoft SQL Server, Scikit-learn, Pandas, NumPy, Power BI<br>
+
 `Tools` · Git, GitHub, Docker, CI/CD, Maven, Vite, GCP, Scrum, Jira, Claude Code, Codex
 
 <details>
@@ -21,8 +24,11 @@ Systems Engineer & Full Stack Developer. I build web applications and APIs to di
   ### Stack
 
   `Backend` · Laravel, PHP, Java, Spring Boot, Python, Django, Node.js, REST APIs<br>
+  
   `Frontend` · JavaScript, TypeScript, React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap<br>
+  
   `Datos` · MySQL, PostgreSQL, Microsoft SQL Server, Scikit-learn, Pandas, NumPy, Power BI<br>
+  
   `Herramientas` · Git, GitHub, Docker, CI/CD, Maven, Vite, GCP, Scrum, Jira, Claude Code, Codex
 </details>
 
