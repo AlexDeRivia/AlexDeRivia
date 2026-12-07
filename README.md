@@ -15,8 +15,6 @@ Ingeniero de sistemas & desarrollador full stack. Construyo aplicaciones y APIs 
 
 `Herramientas` · Git, GitHub, Docker, CI/CD, Maven, Vite, GCP, Scrum, Jira, Claude Code, Codex
 
-**Ahora.** Exploro cómo integrar IA en aplicaciones y en el proceso de desarrollo.
-
 ---
 
 **[Portfolio](https://alexalcantara.dev)** · [LinkedIn](https://www.linkedin.com/in/alex-alcantara-zuniga/)
